@@ -4,8 +4,8 @@
   "semesterStart": "2026-09-07",
   "firstWeek": 0,
   "lastWeek": 16,
-  "lastSyncedAt": "2026-11-29T21:59:16.187Z",
-  "lastRunAt": "2026-11-29T21:59:16.187Z",
+  "lastSyncedAt": "2026-12-06T22:12:10.893Z",
+  "lastRunAt": "2026-12-06T22:12:10.893Z",
   "lastError": null,
   "courses": [
     {
@@ -167,7 +167,7 @@
       "AOR": {"assignment":"mail","selfFeedback":"mail"},
       "BI": {"assignment":"mail","selfFeedback":"mail"},
       "EWA": {"assignment":null,"selfFeedback":"mail"},
-      "IAE": {"assignment":null,"selfFeedback":null},
+      "IAE": {"assignment":"mail","selfFeedback":null},
       "IPS": {"assignment":"mail","selfFeedback":"mail"},
       "PC": {"assignment":"mail","selfFeedback":"mail"},
       "RW": {"assignment":null,"selfFeedback":null},
@@ -294,7 +294,7 @@
       "BI": {"assignment":null,"selfFeedback":null},
       "EWA": {"assignment":null,"selfFeedback":null},
       "IAE": {"assignment":null,"selfFeedback":null},
-      "IPS": {"assignment":null,"selfFeedback":null},
+      "IPS": {"assignment":"mail","selfFeedback":null},
       "PC": {"assignment":null,"selfFeedback":null},
       "RW": {"assignment":null,"selfFeedback":null},
       "SI": {"assignment":null,"selfFeedback":null},
