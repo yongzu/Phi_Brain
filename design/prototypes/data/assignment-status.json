@@ -4,8 +4,8 @@
   "semesterStart": "2026-09-07",
   "firstWeek": 0,
   "lastWeek": 16,
-  "lastSyncedAt": "2026-12-20T18:59:10.266Z",
-  "lastRunAt": "2026-12-20T18:59:10.266Z",
+  "lastSyncedAt": "2026-12-27T19:21:51.236Z",
+  "lastRunAt": "2026-12-27T19:21:51.236Z",
   "lastError": null,
   "courses": [
     {
@@ -322,7 +322,7 @@
       "BI": {"assignment":null,"selfFeedback":null},
       "EWA": {"assignment":null,"selfFeedback":null},
       "IAE": {"assignment":null,"selfFeedback":null},
-      "IPS": {"assignment":null,"selfFeedback":null},
+      "IPS": {"assignment":"mail","selfFeedback":null},
       "PC": {"assignment":null,"selfFeedback":null},
       "RW": {"assignment":null,"selfFeedback":null},
       "SI": {"assignment":null,"selfFeedback":null},
